@@ -11,6 +11,8 @@ media:
   input: public/pliki/aktualnosci
   output: /pliki/aktualnosci
   rename: safe
+  # Dozwolone typy plików (audyt 7.12.2026). Ta sama lista jest w Web-Core, skrypty/adresy_plikow.py (PLIKI_DOZWOLONE).
+  extensions: [pdf, jpg, jpeg, png, webp, gif, doc, docx, xls, xlsx, ppt, pptx, odt, ods, odp, rtf, txt, csv, tex, bib, zip, ps, djvu, mp3, mp4]
 settings:
   commit:
     identity: user
