@@ -19,11 +19,11 @@ tresc_en: >-
   [Information on the PAS
   awards](https://forumakademickie.pl/wydzialy-polskiej-akademii-nauk-nagradzaja-za-osiagniecia/)
 zajawka: >-
-  Profesor **Błażej Wróbel** został uhonorowany przez Wydział III Nauk Ścisłych
-  i Nauk o Ziemi Polskiej Akademii Nauk **Nagrodą Naukową im. Wacława
+  Profesor Błażej Wróbel został uhonorowany przez Wydział III Nauk Ścisłych i
+  Nauk o Ziemi Polskiej Akademii Nauk **Nagrodą Naukową im. Wacława
   Sierpińskiego**.
 zajawka_en: >-
-  Professor **Błażej Wróbel** has been honored with the **Wacław Sierpiński
+  Professor Błażej Wróbel has been honored with the **Wacław Sierpiński
   Scientific Award** by Division III: Mathematics, Physics, Chemistry and Earth
   Sciences of the Polish Academy of Sciences.
 zdjecie: /pliki/aktualnosci/b-azej-wrobel-2024.jpg
