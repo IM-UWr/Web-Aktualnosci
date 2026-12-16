@@ -4,17 +4,26 @@ opublikowany: true
 data: 2026-06-25
 rodzaj: wydarzenie
 tresc_en: Odznaczenia „Wrocławska Wolność” dla doktora Krzysztofa Tabisza
+dla:
+  - pracownicy
+  - studenci
+  - doktoranci
 zdjecie: /pliki/aktualnosci/tabisz.jpg
 zdjecie_opis: dr Krzysztof Tabisz
-dla: []
+zalaczniki:
+  - nazwa: Nota biograficzna doktora Krzysztofa Tabisza
+    plik: /pliki/aktualnosci/nota-biograficzna-krzysztof-tabisz.pdf
+    pozycja: false
+zaklad: rownania-rozniczkowe
 ---
-W czwartek 25 czerwca 2026 roku odbyła się uroczysta gala, podczas której wręczono odznaczenia „Wrocławska Wolność”. Uhonorowano nią 34 osoby, które angażowały się w działalność opozycyjną przed 1989 rokiem. 
+### Odznaczenie „Wrocławska Wolność” dla dr. Krzysztofa Tabisza
 
-Odznaką uhomorowany zosłam m.in. dr Krzystof Tabisz - emertowany pracowninik Instytutu Matematycznego
+W czwartek, 25 czerwca 2026 roku, odbyła się uroczysta gala wręczenia odznaczeń „Wrocławska Wolność”. Wyróżniono 34 osoby, które przed 1989 rokiem angażowały się w działalność opozycyjną na rzecz wolności i demokracji.
 
-[Informacje o odzanczeniach](https://uwr.edu.pl/wroclawska-wolnosc-2026/)
+W gronie uhonorowanych znalazł się **dr Krzysztof Tabisz**, emerytowany pracownik Instytutu Matematycznego Uniwersytetu Wrocławskiego.
 
-[Nota biograficzna dra Krzysztofa Tabisza]()
+[Więcej informacji o odznaczeniach](https://uwr.edu.pl/wroclawska-wolnosc-2026/)
+
 
 
 
