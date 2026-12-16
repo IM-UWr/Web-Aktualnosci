@@ -3,7 +3,23 @@ tytul: dr Krzysztof Tabisz odznaczony nagrodą "Wrocławska Wolność"
 opublikowany: true
 data: 2026-06-25
 rodzaj: wydarzenie
-tresc_en: Odznaczenia „Wrocławska Wolność” dla doktora Krzysztofa Tabisza
+tresc_en: >-
+  ### Dr Krzysztof Tabisz Honored with the “Wrocław Freedom” Award
+
+
+  On Thursday, June 25, 2026, a ceremony was held to present the **“Wrocław
+  Freedom”** awards. The distinction was awarded to 34 individuals who had been
+  involved in the democratic opposition movement in Poland before 1989.
+
+
+  Among the recipients was **Dr Krzysztof Tabisz**, a retired member of the
+  Institute of Mathematics at the University of Wrocław.
+
+
+  [More information about the awards (in
+  Polish)](https://uwr.edu.pl/wroclawska-wolnosc-2026/)
+zajawka: Odznaczenie „Wrocławska Wolność” dla dr. Krzysztofa Tabisza
+zajawka_en: Dr Krzysztof Tabisz Honored with the “Wrocław Freedom” Award
 dla:
   - pracownicy
   - studenci
