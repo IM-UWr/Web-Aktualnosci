@@ -48,6 +48,11 @@ content:
     description: Odznacz, żeby przygotować wpis bez pokazywania go na stronie publicznej (szkic).
     type: boolean
     default: true
+  - name: na_tv
+    label: Pokaż na ekranach TV w budynku
+    description: Zaznacz, żeby wpis trafił jako slajd na telewizory Instytutu. Zwykła aktualność jest na ekranie 14 dni od daty publikacji, wydarzenie — do jego końca. Na ekranie widać tytuł, zajawkę, termin, miejsce, zdjęcie główne i kod QR do wpisu.
+    type: boolean
+    default: false
   - name: data
     label: Data publikacji
     type: date
@@ -374,6 +379,83 @@ content:
     options:
       values: *id001
     description: (lista z innego repozytorium — nowa pozycja wymaga dopisania w konfiguracji)
+- name: slajdy-tv
+  label: Slajdy TV
+  description: Komunikaty tylko na ekrany TV w budynku (nie trafiają do Aktualności na stronie). Aktualność ze strony pokażesz na TV polem „Pokaż na ekranach TV” w samej aktualności.
+  type: collection
+  path: src/content/slajdy-tv
+  format: yaml-frontmatter
+  filename:
+    template: '{year}-{month}-{day}-{primary}.md'
+  view:
+    fields:
+    - tytul
+    - od
+    - do
+    - uklad
+    primary: tytul
+    sort: [od]
+    default:
+      sort: od
+      order: desc
+  fields:
+  - name: tytul
+    label: Tytuł (na ekranie najwyżej 80 znaków)
+    type: string
+    required: true
+  - name: opublikowany
+    label: Opublikowany — widoczny na ekranach
+    description: Odznacz, żeby przygotować slajd bez pokazywania go na ekranach.
+    type: boolean
+    default: true
+  - name: tresc
+    label: Treść (na ekranie najwyżej 240 znaków, zwykły tekst)
+    type: text
+  - name: uklad
+    label: Układ slajdu
+    type: select
+    default: karta
+    options:
+      values:
+      - name: karta
+        label: Karta (tytuł, tekst, opcjonalnie zdjęcie)
+      - name: plakat
+        label: Plakat (grafika na cały ekran)
+      - name: pilne
+        label: Pilne (czerwony pasek, dłużej na ekranie)
+  - name: pilne
+    label: Pilne (wyświetlane pierwsze i dłużej — 18 s zamiast 10 s)
+    type: boolean
+    default: false
+  - name: grafika
+    label: Grafika (zdjęcie albo plakat; poziomo 16:9)
+    type: image
+    options:
+      media: aktualnosci
+      path: public/pliki/aktualnosci/tv
+  - name: od
+    label: Pokazuj od (puste = od razu)
+    type: date
+    options:
+      time: true
+      format: yyyy-MM-dd'T'HH:mm
+  - name: do
+    label: Pokazuj do (puste = 14 dni od „Pokazuj od”)
+    type: date
+    options:
+      time: true
+      format: yyyy-MM-dd'T'HH:mm
+  - name: qr_url
+    label: Link w kodzie QR (pełny adres https://…; puste = bez kodu)
+    type: string
+    pattern:
+      regex: ^(|https?://.+)$
+      message: Wpisz pełny adres zaczynający się od https://
+  - name: body
+    label: Notatka redakcyjna (nie trafia na ekran)
+    type: code
+    options:
+      format: markdown
 - name: strony
   label: Strony
   description: 'Adres strony = ścieżka pliku, np. aktualnosci.md → /aktualnosci. Teksty stron z listą (tytuł, opis, hasło i tekst nad listą) to też strony: aktualnosci.md (Aktualności), kariera.md (Kariera, strona /aktualnosci/kariera z ofertami pracy, staży i stypendiów), obrony-doktorskie.md (Obrony doktorskie). Brak takiej strony nic nie psuje — lista pokaże domyślny tytuł i hasło, bez tekstu. Treść w jawnym Markdownie, jak w Studiach.'
