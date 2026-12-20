@@ -1,5 +1,6 @@
 ---
 tytul: Medal Uniwersytetu Wrocławskiego
+tytul_en: The University of Wrocław Medal
 opublikowany: true
 na_tv: false
 data: 2025-11-14
