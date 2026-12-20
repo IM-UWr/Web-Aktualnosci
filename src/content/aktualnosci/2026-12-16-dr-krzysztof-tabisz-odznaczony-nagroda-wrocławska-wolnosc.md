@@ -1,11 +1,11 @@
 ---
-tytul: dr Krzysztof Tabisz odznaczony nagrodą "Wrocławska Wolność"
+tytul: Odznaka  "Wrocławska Wolność"
+tytul_en: “Wrocław Freedom”  awards
 opublikowany: true
+na_tv: false
 data: 2026-06-25
-rodzaj: wydarzenie
+rodzaj: sukces
 tresc_en: >-
-  ### Dr Krzysztof Tabisz Honored with the “Wrocław Freedom” Award
-
 
   On Thursday, June 25, 2026, a ceremony was held to present the **“Wrocław
   Freedom”** awards. The distinction was awarded to 34 individuals who had been
@@ -32,8 +32,6 @@ zalaczniki:
     pozycja: false
 zaklad: rownania-rozniczkowe
 ---
-### Odznaczenie „Wrocławska Wolność” dla dr. Krzysztofa Tabisza
-
 W czwartek, 25 czerwca 2026 roku, odbyła się uroczysta gala wręczenia odznaczeń „Wrocławska Wolność”. Wyróżniono 34 osoby, które przed 1989 rokiem angażowały się w działalność opozycyjną na rzecz wolności i demokracji.
 
 W gronie uhonorowanych znalazł się **dr Krzysztof Tabisz**, emerytowany pracownik Instytutu Matematycznego Uniwersytetu Wrocławskiego.
