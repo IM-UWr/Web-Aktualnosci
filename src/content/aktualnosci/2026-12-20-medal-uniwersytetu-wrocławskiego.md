@@ -16,8 +16,8 @@ tresc_en: >-
   achievements, many years of academic service, and significant contributions to
   the development and international reputation of the Wrocław mathematical
   community.
-zajawka: "Medal Uniwersytetu Wrocławskiego "
-zajawka_en: University of Wrocław Medal
+zajawka: Medal Uniwersytetu Wrocławskiego dla profesora Piotra Bilera
+zajawka_en: University of Wrocław Medal for professor Piotr Biler
 dla:
   - doktoranci
   - pracownicy
