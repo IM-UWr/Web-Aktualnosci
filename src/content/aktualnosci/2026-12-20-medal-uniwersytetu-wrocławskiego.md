@@ -30,6 +30,6 @@ zaklad: rownania-rozniczkowe
 ---
 Medal Uniwersytetu Wrocławskiego przyznaje Senat Uczelni w uznaniu szczególnych zasług dla Uniwersytetu.
 
-Podczas uroczystych obchodów Święta Uniwersytetu Wrocławskiego 14 listopada 2025 r. medal otrzymał wybitni matematyk, ** profesor Piotr Biler**  — w uznaniu jego osiągnięć naukowych, wieloletniej działalności akademickiej i wkładu w rozwój i międzynarodową renomę wrocławskiego ośrodka matematycznego.
+Podczas uroczystych obchodów Święta Uniwersytetu Wrocławskiego 14 listopada 2025 r. medal otrzymał wybitni matematyk, **profesor Piotr Biler**  — w uznaniu jego osiągnięć naukowych, wieloletniej działalności akademickiej i wkładu w rozwój i międzynarodową renomę wrocławskiego ośrodka matematycznego.
 <!-- TEKST: Zwykły tekst. Akapity oddziela pusta linia. Pliki: wgraj w „Media” i w linku wpisz, gdzie leży w Media: [tekst](nazwa.pdf), w folderze: [tekst](folder/nazwa.pdf); z innego repozytorium: [tekst](Web-Nauka/nazwa.pdf). Po wgraniu sprawdź nazwę w Media: gdy taka już jest, CMS dopisze -1. -->
 <!-- Rejestracja, program, plakat: wstaw link w osobnej linii. -->
