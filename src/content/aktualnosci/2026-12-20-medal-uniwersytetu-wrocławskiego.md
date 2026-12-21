@@ -22,6 +22,8 @@ dla:
   - doktoranci
   - pracownicy
 zdjecie: /pliki/aktualnosci/biler.jpg
+zdjecie_opis: Piotr Biler
+zdjecie_opis_en: Piotr Biler
 galeria:
   - plik: /pliki/aktualnosci/582104771-851207037497352-7770767891020322973-n.jpg
     pozycja: false
