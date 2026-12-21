@@ -22,6 +22,9 @@ dla:
   - doktoranci
   - pracownicy
 zdjecie: /pliki/aktualnosci/biler.jpg
+galeria:
+  - plik: /pliki/aktualnosci/582104771-851207037497352-7770767891020322973-n.jpg
+    pozycja: false
 zalaczniki:
   - nazwa: Nota biograficzna prof. Piotra Bilera
     plik: /pliki/aktualnosci/piotr-biler-nota-biograficzna-medal-uwr-2025.pdf
